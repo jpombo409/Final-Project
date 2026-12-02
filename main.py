@@ -598,7 +598,7 @@ assert round(test_state.percent_yield, 2) == 83.33
 # START WEBSITE
 # -----------------------------------------
 hide_debug_information()
-set_website_style("magick")
+set_website_style("water")
 start_server(State(
     "",
     [],
